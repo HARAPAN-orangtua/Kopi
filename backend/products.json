@@ -1,0 +1,74 @@
+[
+  {
+    "id":1,
+    "name":"Gayo Arabica - Whole Bean",
+    "description":"Kopi Arabica dari dataran tinggi Gayo. Cita rasa cokelat dan buah, aftertaste panjang.",
+    "price":85000,
+    "weight":250,
+    "type":"arabica",
+    "roast":"medium",
+    "taste":"Cokelat, Buah",
+    "origin":"Aceh",
+    "image":"https://picsum.photos/seed/gayo/400/300"
+  },
+  {
+    "id":2,
+    "name":"Toraja Arabica - Ground",
+    "description":"Aroma tanah basah dan karamel. Kualitas specialty dari Toraja. Cocok untuk pour over.",
+    "price":90000,
+    "weight":250,
+    "type":"arabica",
+    "roast":"dark",
+    "taste":"Earthy, Karamel",
+    "origin":"Sulawesi",
+    "image":"https://picsum.photos/seed/toraja/400/300"
+  },
+  {
+    "id":3,
+    "name":"Java Robusta - Instant",
+    "description":"Robusta klasik dengan body kuat. Ideal untuk campuran espresso dan kopi susu.",
+    "price":45000,
+    "weight":200,
+    "type":"robusta",
+    "roast":"dark",
+    "taste":"Pahit, Body Kuat",
+    "origin":"Jawa",
+    "image":"https://picsum.photos/seed/java/400/300"
+  },
+  {
+    "id":4,
+    "name":"Flores Arabica - Single Origin",
+    "description":"Keasaman seimbang, aroma bunga, cocok untuk penyeduhan manual. Terkenal lembut dan kompleks.",
+    "price":98000,
+    "weight":250,
+    "type":"arabica",
+    "roast":"light",
+    "taste":"Floral, Bright",
+    "origin":"Nusa Tenggara",
+    "image":"https://picsum.photos/seed/flores/400/300"
+  },
+  {
+    "id":5,
+    "name":"Sumatra Mandheling - Dark Roast",
+    "description":"Rasa pekat dengan body tebal dan aftertaste cokelat gelap. Tepat untuk espresso dan French press.",
+    "price":88000,
+    "weight":250,
+    "type":"arabica",
+    "roast":"dark",
+    "taste":"Cokelat Gelap, Body",
+    "origin":"Sumatra",
+    "image":"https://picsum.photos/seed/mandheling/400/300"
+  },
+  {
+    "id":6,
+    "name":"Bali Kintamani - Medium Roast",
+    "description":"Keasaman lembut, aroma jeruk, dan aftertaste bersih. Sangat cocok untuk filter.",
+    "price":92000,
+    "weight":250,
+    "type":"arabica",
+    "roast":"medium",
+    "taste":"Citrus, Floral",
+    "origin":"Bali",
+    "image":"https://picsum.photos/seed/bali/400/300"
+  }
+]

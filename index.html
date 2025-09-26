@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KopiLokal — Kopi Nusantara</title>
+  <meta name="description" content="KopiLokal: toko kopi online. Pilih arabica dan robusta terbaik dari berbagai daerah. Belanja cepat dan aman.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">KopiLokal</div>
+      <nav class="nav">
+        <input id="search" class="search" placeholder="Cari kopi, asal, rasa...">
+        <button id="cart-toggle" class="cart-btn">Keranjang (<span id="cart-count">0</span>)</button>
+      </nav>
+      <button class="menu-toggle" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="https://picsum.photos/1200/600?coffee" alt="kopi" class="hero-img">
+      <div class="hero-overlay">
+        <h1>Rasakan Kopi Nusantara</h1>
+        <p>Petik biji terbaik. Sangrai dengan hati. Nikmati aroma dan rasa yang menempel di setiap cangkir.</p>
+        <button id="cta-hero" class="btn-primary">Belanja Sekarang</button>
+      </div>
+    </section>
+
+    <section class="content container">
+      <aside class="sidebar">
+        <h3>Filter</h3>
+        <div>
+          <label><input type="radio" name="jenis" value="all" checked> Semua</label>
+        </div>
+        <div>
+          <label><input type="radio" name="jenis" value="arabica"> Arabica</label>
+        </div>
+        <div>
+          <label><input type="radio" name="jenis" value="robusta"> Robusta</label>
+        </div>
+        <h4>Tingkat Roast</h4>
+        <select id="roast-filter">
+          <option value="all">Semua</option>
+          <option value="light">Light</option>
+          <option value="medium">Medium</option>
+          <option value="dark">Dark</option>
+        </select>
+      </aside>
+
+      <section class="catalog">
+        <div class="catalog-grid" id="product-grid">
+          <!-- Produk dimuat lewat JS -->
+        </div>
+      </section>
+    </section>
+
+    <section class="testimonials container">
+      <h2>Testimonial</h2>
+      <div class="testimonial-slider" id="testimonial-slider">
+        <blockquote class="slide">Rasa pekat dan seimbang. Cocok untuk pagi hari.</blockquote>
+        <blockquote class="slide">Aroma segar. Pengiriman cepat dan kemasan rapi.</blockquote>
+        <blockquote class="slide">Saya suka varian arabica medium roast ini.</blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Kontak</h4>
+        <p>Jl. Kopi No.1, Bandung</p>
+        <p>Email: info@kopilokal.example</p>
+      </div>
+      <div>
+        <h4>Sosial</h4>
+        <p><a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick view modal -->
+  <div id="quickview" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="qv-close" class="modal-close">×</button>
+      <div id="qv-content"></div>
+    </div>
+  </div>
+
+  <!-- Cart slide -->
+  <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+    <button id="cart-close" class="modal-close">×</button>
+    <h3>Keranjang</h3>
+    <div id="cart-items"></div>
+    <div class="cart-total">Total: <span id="cart-total">0</span></div>
+    <button id="checkout-btn" class="btn-primary">Checkout</button>
+  </aside>
+
+  <!-- Checkout form modal -->
+  <div id="checkout-modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="checkout-close" class="modal-close">×</button>
+      <h3>Checkout</h3>
+      <form id="checkout-form">
+        <label>Nama lengkap<input name="name" required></label>
+        <label>Alamat<input name="address" required></label>
+        <label>Metode pembayaran<select name="payment">
+          <option value="transfer">Transfer</option>
+          <option value="cod">COD</option>
+        </select></label>
+        <button type="submit" class="btn-primary">Bayar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
